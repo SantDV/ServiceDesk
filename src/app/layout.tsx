@@ -1,11 +1,8 @@
 import type { Metadata } from "next";
-import { Plus_Jakarta_Sans } from "next/font/google";
+import { Inter } from "next/font/google";
 import "./globals.css";
 
-const jakarta = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-});
+const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: "ServiceDesk | Soporte Técnico, Reparación de PC y Venta de Hardware",
@@ -31,7 +28,7 @@ export default function RootLayout({
   return (
     <html lang="es">
       <body
-        className={`${jakarta.className} bg-[#F8FAFC] text-[#0F172A] antialiased selection:bg-[#0284C7] selection:text-white`}
+        className={`${inter.className} bg-[#F8FAFC] text-[#0F172A] antialiased selection:bg-[#0284C7] selection:text-white`}
       >
         {children}
       </body>
